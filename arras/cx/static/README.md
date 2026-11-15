@@ -6,6 +6,7 @@ These client builds are sorted based on their earliest known timestamp on archiv
 - 56b3b1cd5ce3e375: 2022-11-28T04:34:53
 - 705115e8a44a98f5: 2022-12-03T10:43:44
 - 3223b934f0272a8a: 2022-12-12T04:30:24
+- fd63076f11f52482: 2026-11-05T20:48:--
 
 # Partial Archive
 - 0ecad6bcb7a7538a: 2022-12-10T20:12:23 (missing `app.wasm`)
