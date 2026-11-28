@@ -7,7 +7,9 @@ This archive contains:
 	- arras-template (`Last updated 2022-09-19, intended for use on arras.cx`)
 	- Forked (cx) version (`Incomplete, client only, last updated 2022-12-12`)
 	- Damocles' Home Menu Concept (`Last updated 2023-01-28`)
-- Oxyrex (`Last updated 2022-03-21`)
+- Oxyrex
+	- Server (`Last updated 2022-03-21`)
+	- Mockup Converter(?) (`Last updated 2022-05-20`)
 - woomy-arras.io
 	- Hellcat Woomy (`Mostly incomplete, last updated 2020-09-03`)
 	- Oblivion Woomy (`Last updated 2022-08-26`)
