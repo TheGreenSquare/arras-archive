@@ -1,5 +1,5 @@
 # Arras Archive
-All of these are subject to the licenses they were released under.
+All of these are subject to the licenses they were released under. All dates are in YYYY-MM-DD.
 
 ## arras.io
 - diep2.io GameMaker mockups (`/diep2/` — `All known versions besides 0.0.1.1 are archived`)
