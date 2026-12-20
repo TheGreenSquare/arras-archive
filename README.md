@@ -10,8 +10,8 @@ All of these are subject to the licenses they were released under.
 - Damocles' Home Menu Concept (`/arras-home-menu-concept/` — `Last updated 2023-01-28`)
 
 ## Open Source Arras
-- aps-plus (`/aps-plus/` - `Last updated 2022-12-31`)
-- [aps-plus-plus](<https://github.com/Taureon/aps-plus-plus>) (`/aps-plus-plus/` - `Last updated 2025-11-28`)
+- aps-plus (`/aps-plus/` — `Last updated 2022-12-31`)
+- [aps-plus-plus](<https://github.com/Taureon/aps-plus-plus>) (`/aps-plus-plus/` — `Last updated 2025-11-28`)
 
 ## Oxyrex
 - Server (`/oxyrex/` — `Last updated 2022-03-21`)
