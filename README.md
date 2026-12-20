@@ -1,16 +1,20 @@
 # Arras Archive
-This archive contains:
+All of these are subject to the licenses they were released under.
 
-- arras.io
-	- diep2.io GameMaker mockup builds (`All known versions besides 0.0.1.1 are archived`)
-	- Original (nepphhh) version (`Last updated 2019-01-02`)
-	- arras-template (`Last updated 2022-09-19, intended for use on arras.cx`)
-	- Forked (cx) version (`Incomplete, client only, last updated 2022-12-12`)
-	- Damocles' Home Menu Concept (`Last updated 2023-01-28`)
-- Oxyrex
-	- Server (`Last updated 2022-03-21`)
-	- Mockup Converter(?) (`Last updated 2022-05-20`)
-- woomy-arras.io
-	- Hellcat Woomy (`Mostly incomplete, last updated 2020-09-03`)
-	- Oblivion Woomy (`Last updated 2022-08-26`)
-	- .App Woomy (`Last updated 2023-09-02`)
+## arras.io
+- diep2.io GameMaker mockups (`/diep2/` — `All known versions besides 0.0.1.1 are archived`)
+- Original (neph) version (`/arras-neph/` — `Last updated 2019-01-02`)
+- arras-template (`/arras-template/` — `Last updated 2022-09-19`)
+- Oblivion's arras-template (`/arras-template-oblivion/` — `Last updated 2022-04-29`)
+- Forked (cx) version **(Incomplete, client only)** (`/arras-cx/` — `Last updated 2022-12-12`)
+- Damocles' Home Menu Concept (`/arras-home-menu-concept/` — `Last updated 2023-01-28`)
+
+## Oxyrex
+- Server (`/oxyrex/` — `Last updated 2022-03-21`)
+- Mockup converter(?) (`/oxyrex-mockup-converter/` — `Last updated 2022-05-20`)
+
+## Woomy-Arras
+- Hellcat Woomy **(Mostly incomplete)** (`/woomy-hellcat/` — `Last updated 2020-09-03`)
+- CX Woomy **(Incomplete, client only)** (`/woomy-cx/` — `Last updated 2022-06-23`)
+- Oblivion Woomy (`/woomy-oblivion/` — `Last updated 2022-08-26`)
+- .App Woomy (`/woomy-app/` — `Last updated 2023-09-02`)
