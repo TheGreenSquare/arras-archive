@@ -3,14 +3,15 @@ All of these are subject to the licenses they were released under.
 
 ## arras.io
 - diep2.io GameMaker mockups (`/diep2/` — `All known versions besides 0.0.1.1 are archived`)
-- [Original (neph) version](<https://github.com/nepphhh/arrasio/>) (`/arras-neph/` — `Last updated 2019-01-02`)
+- [Original (neph) version](<https://github.com/nepphhh/arrasio>) (`/arras-neph/` — `Last updated 2019-01-02`)
 - arras-template (`/arras-template/` — `Last updated 2022-09-19`)
 - Oblivion's arras-template (`/arras-template-oblivion/` — `Last updated 2022-04-29`)
 - Forked (cx) version **(Incomplete, client only)** (`/arras-cx/` — `Last updated 2022-12-12`)
 - Damocles' Home Menu Concept (`/arras-home-menu-concept/` — `Last updated 2023-01-28`)
 
 ## Open Source Arras
-- (coming soon)
+- aps-plus (`/aps-plus/` - `Last updated 2022-12-31`)
+- [aps-plus-plus](<https://github.com/Taureon/aps-plus-plus>) (`/aps-plus-plus/` - `Last updated 2025-11-28`)
 
 ## Oxyrex
 - Server (`/oxyrex/` — `Last updated 2022-03-21`)
