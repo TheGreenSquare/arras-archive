@@ -1,3 +1,698 @@
+# Patch [2026-12-16]
+- The game now requires the client and server to have the exact same build version.
+
+# Announcement [2026-12-16]
+- Maintenance has been completed.
+
+# Announcement [2026-12-16]
+- Arras.io will be undergoing maintenance on {{Intl.DateTimeFormat([],{weekday:'long',month:'numeric',day:'numeric'}).format(new Date('2026-12-19T10:00:00Z'))}} at around {{Intl.DateTimeFormat([],{hour:'numeric',timeZoneName:'short'}).format(new Date('2026-12-19T10:00:00Z'))}}.
+- All servers will temporarily shut down during the maintenance window, but we expect it to be brief.
+- While arras.io has always had rules, we're making them official starting with the next update. You can now read them now in the new rules menu. The Privacy Policy and Terms of Service have also been updated and are linked in the links menu.
+
+# Balance [2026-12-14]
+- Removed Fashionerdrive, Internerdrive, Warkdrive, Heaverdrive, and Tosser.
+- Replaced Heaverdrive and Tosser with Escalator.
+- Buffed Draftsman's blocks to be the same as Architect but reduced its fragment count from 5 to 3.
+- Buffed Tumble and Gizmo's bullet health.
+- Buffed Leprechaun's swarms.
+- Gave Top Banana the Foundry minion buff.
+- Reworked Apiarist by making it's bees more Baltimore-like.
+- Slightly buffed Cannonade's bullet health and bullet damage.
+- Slightly buffed Ricochet, Inventor and Designer's blocks.
+- Fixed Destabalizer's name.
+
+# Update [2026-12-10]
+- Over 30 new tanks have been added to Arms Race, including the Contestant, Pixie, and reworked Scout branch. See the Balance tab for more details.
+
+# Event [2026-12-10]
+- The Winter Mayhem event has arrived in Siege once again this year!
+- More bosses will be spawning than usual, and they'll be smaller and faster. They've also been festively renamed.
+- To help out, a friendly Mothership will arrive on wave 10, and respawn after 10 waves if destroyed. Press F to take control of it.
+
+# Balance [2026-12-10]
+- Added two new branches: Pixie and Contestant.
+- Scout is now a Tier 3 branch instead of Tier 4, replacing Machine Guard. Machine Guard's previous upgrades have been tweaked or moved accordingly to Scout.
+- Added various new Tier 4 tanks.
+- Buffed Foctillery branch's mini bullets' health and accuracy.
+- Buffed Pommel's main bullet to have the same stats as Basic.
+- Buffed Spawner and Cruiser Hybrid tanks' FOV range to be the same as Hybrid drones.
+- Slightly buffed Foundry branch's minion body damage.
+- Slightly buffed Enforcer branch's bullet health.
+- Slightly buffed Widget branch's bullet health and damage but nerfed Accipiter.
+- Slightly nerfed the size of Banger and Bonker branch.
+- Slightly nerfed Banger branch's HP and Shield.
+- Slightly tweaked Heat's design to match Dual better.
+- Nerfed Pleuron's mini bullet reload.
+- Gave cobbler branch hybrid drive drones and removed cobblerdrive.
+- Removed Dotter and replaced it with a new tank: Squasher.
+- Merged Overmech and Overtrapperdrive into one tank.
+- Fixed Fabrication's minion bullets to be the same as Foundry.
+- Fixed incorrect cannon delays on various Battery branch tanks.
+- Trapper and Swarm healing drones now deal reduced knockback like all other healing projectiles.
+- Fixed various auto-turrets, drones, and other AIs having incorrect FOVs.
+- Rogue Palisade's minion spawners now fire constantly.
+
+# Patch [2026-12-10]
+- Fixed quick respawn not working after using `+M in Sandbox.
+- Saved restarts now resume after 30 seconds instead of 60 seconds.
+
+# Patch [2026-12-07]
+- Fixed several bugs that caused occasional server crashes.
+- Fixed players in Sandbox retaining operator indefinitely after disconnecting. It's now capped to 30 seconds.
+- $ arena close is no longer publicly accessible.
+
+# Update [2026-12-05]
+- Labyrinth 4TDM has just come back as a second server! Everything works the same as in the classic Labyrinth, except that Dreadnoughts are not put on their own team.
+- The healing of most Healers has been doubled. Physician and Chemist were nerfed.
+- The health and damage of every Rogue boss has been buffed in varying amounts, except for the damage of the Rogue Armada which has been rebalanced.
+- Siege boss builds in normal modes are capped at 9 again. Arms Race Siege bosses receive 2 extra points in all skills. Growth Arms Race Siege bosses receive 4 extra points in all skills.
+- The Rogue Palisade no longer appears in normal modes. Instead, all mystical bosses will have a chance of appearing.
+- We've also applied another round of Arms Race changes. Check out the Balance tab for the full list!
+
+# Patch [2026-12-05]
+- The class tree can now be zoomed out further, but it won't show tank previews when zoomed too far out.
+- Fixed a few bugs with dragging the class tree.
+- Your tank will now stop moving when you're lagging instead of continuing to move in the same direction.
+
+# Balance [2026-12-05]
+- Buffed Kite, Bateleur, Marabou, Katala, Lapse, and Yatagarasu's thruster speeds to match their respective counterparts.
+- Buffed Overhybrids' FOVs to be the same as Overseer's.
+- Slightly buffed Conduit and Phoenix branch's bullet health.
+- Slightly buffed Duo's bullet damage.
+- Very slightly buffed Enforcer branch's reload.
+- Slightly nerfed Goshawk's traps.
+- Buffed Conveyor's swarms.
+- Fixed Fortress, Carrier, and Commander's swarms; they're now consistent with Cruiser's.
+- Buffed Commander branch's Overseer drone spawn rate.
+- Nerfed Despot, Kingpin, and General's movement speeds to be the same as Overlord's.
+- Fixed Battleship's swarm reload.
+- Fixed Conjurer branch's FOV to be the same as Commander.
+- Fixed various Battleship tanks' FOVs to be more consistent.
+- Added Equalizer barrels to Brink.
+- Reworked Juggernaut to no longer crit and reduced its fragment count from 6 to 4, while overall buffing block fragments.
+- Reworked Cruiser Hybrid tank's swarms; they now behave like Hybrid drones. This also applies to Battleship AI swarms.
+- Nerfed Mega Auto tank's turret bullet density.
+- Nerfed Shopper's movement speed to match Factory's.
+- Reverted Leviathan's main missile size.
+- Added Spanner to Combo branch.
+- Fixed Septa-Trapper branch's firing delay to match normal modes.
+- Fixed Penta Shot branch's barrel design.
+- Fixed Propper's barrel design.
+- Buncher is a little faster.
+
+# Patch [2026-11-29]
+- Fixed Siege boss builds not being able to have more than 9 skill points for each skill upgrade.
+- Fixed Ragnarok having no shield.
+- Fixed quick upgrades not applying builds correctly for Smasher branch.
+- Doubled the number of walls that can be built at once in Sandbox.
+- Increased the default recording quality.
+- Added the $ unblock command.
+
+# Update [2026-11-26]
+- We're excited to announce that arras.io now has a new, upgraded server in the US East region! We're expecting that it will have better performance and latencies under 100 ms for players across US and Europe, and we may replace the US Central server with it in a future update.
+- You can now press Q+Enter to respawn and immediately upgrade to the tank and build you last used.
+- Rogue bosses no longer switches targets to players who are AFK or have override enabled.
+- Sandbox servers now show who closed the server, and when they reopen, they'll wait for 30 seconds before randomly choosing a player to give operator access to.
+- There is now only one Nexus server.
+
+# Balance [2026-11-26]
+- Nerfed Medicaid and Medicare to have only one, automatically aiming barrel with an increased speed and range.
+- Reworked Dual branch's stats, its small bullet now properly does damage.
+- Buffed Prober branch to have the same bullet health and penetration as Hunter.
+- Buffed Mega Hunter branch to have slightly more reload and bullet health.
+- Buffed Discharger branch but nerfed Concoctor.
+- Fixed Slingshot's first bullet being slower than the second.
+- Synced Slingshot's FOV with Hunter's.
+- Fixed some of Integrator tanks drone speed.
+- Fixed Hightailer's design to match Brisker.
+
+# Update [2026-11-23]
+- Today, we're reintroducing Medicare for all Old Dreadnoughts, and at level 150, you'll also become eligible for Medicaid.
+- Hovering over a server in the server list now shows how long the arena has been open for and when it will expire.
+- Incognito mode can now be enabled mid-run by turning on the option and rejoining the game. However, existing runs using incognito may not turn it off.
+
+# Patch [2026-11-23]
+- Player dots that would fall outside the minimap now appear along its edge.
+- Added reset buttons at the bottom of the Options and Keybinds tabs of the options menu.
+- Added a workaround for certain ads covering up the game.
+
+# Update [2026-11-21]
+- Quick upgrades can now be used for class upgrades. Hold I and Y and press 1 to save your current class upgrade into the first quick upgrade slot. Later on, you can press Q+1 to apply both the class and skill upgrades you saved.
+- Siege's Fortress layout is now significantly smaller, while the Citadel layout now has 5 sanctuaries!
+- We've also applied another round of Arms Race balance changes and fixes. Check out the Balance section for the full list of changes!
+
+# Patch [2026-11-21]
+- Bigger players can now see invisible tanks proportionally farther, and invisible tanks are also more visible the smaller they are compared to you.
+- Old Dreadnoughts now use the same color as Rogue bosses.
+- Fixed bosses getting stuck on walls in the new Fortress layout.
+- Class upgrade keys are now shown only when the class upgrade modifier is held.
+
+# Balance [2026-11-21]
+- Buffed Productionist branch's movement speed and FOV to match Cruiser branch.
+- Buffed Vicinity branch's bullet range, with an extra bullet range buff for Vicinity itself.
+- Buffed Bigger Cheese's reload.
+- Buffed Honchodrive branch's bullet damage on its auto turrets.
+- Buffed Bricklayer's blocks and nerfed its reload to match Builder.
+- Buffed Big Mac's and Sharpshooter's recoil.
+- Buffed Leviathan's bullet size overall and reverted the bullet health nerf.
+- Slightly buffed Manufacture's minion size.
+- Slightly buffed Duo's bullet health and damage.
+- Slightly buffed Gadget Gun's bullet health but nerfed its bullet penetration.
+- Nerfed Charger branch's damage but made it more accurate to crit.
+- Nerfed Fissure's mini bullets.
+- Nerfed Ternion's bullet damage slightly but buffed its movement speed.
+- Swapped Coilgun and Finger's reload.
+- Added Baltimore swarms to Thunderbolt.
+- Added Volley pellets to Barrage.
+- Added a few missing upgrade paths.
+- Removed aim lock from Courier and Circus.
+- Removed Canvasser branching from Hunter.
+- Fixed Pollen being really really ugly.
+- Fixed Bent Barricade's stats not syncing up with Bent Minigun.
+- Fixed missing tooltips for numerous Hunter tanks.
+- Designed Honchodrive branch's auto turrets to look more mega-like.
+- Synced Constructor, Boomer, Assembler and Architect branch's FOV with Builder's.
+- Synced Bent Streamliner's and Stapler's FOV with Streamliner's.
+- Synced Goshawk and Maw's FOV with Barricade's.
+- Synced Scout's back trap cannon with Machine Trapper's.
+- Synced Dual branch's FOV and scope with Hunter's.
+- Synced Ordnance's scope with Hunter's.
+
+# Patch [2026-11-18]
+- Fixed players spawning without a team in Tag.
+- Made some AIs more accurate.
+
+# Update [2026-11-16]
+- Quick skill upgrades are now officially released! Hold I and press 1 to save your current skill upgrades into the first quick upgrade slot. Later on, you can press Q+1 to apply the skill upgrades you saved.
+- Class upgrades are now done with a modifier key. For example, press Y+1 to upgrade to Twin.
+- The class tree now shows the sequence of keys needed to upgrade to that class when the Y key is held.
+- Skill upgrade keys are now rebindable.
+- The game no longer waits for ads to load before allowing you to spawn.
+
+# Patch [2026-11-15]
+- Fixed a bug where the mobile scope button isn't visible.
+- Keybinds can now be configured to a mouse button instead of only keys on the keyboard.
+- Additional control keybinds can now be configured.
+- Replaced the reverse control toggle with a more flexible alternate controls system. Pressing B will swap between the normal, main set of controls and a second, alternate set of controls.
+- Added an indicator for the video recorder.
+
+# Update [2026-11-14]
+- Arms Race has just received 34 new tanks, including a new Conjurer branch, alongside another round of balance changes and fixes! Check out the Balance section for more info.
+- All tanks can now scope using the V key, allowing you to zoom in toward a specific part of your FOV. Right clicking will no longer scope.
+- Default keybinds have been updated: reverse aim is now N, score pause is P, take screenshot is F2, and record video is F3.
+- Added frame rate limits and more resolution settings to the options menu.
+- Polygons should now be more evenly distributed in larger arenas.
+- Labyrinth now has four teams again.
+
+# Patch [2026-11-14]
+- Whirlwind's satellite rotation can now be reversed by holding X or the middle mouse botton.
+- The ad now moves out of the way when opening the options menu.
+- Fixed a misalignment when placing walls in Sandbox.
+- Fixed the word filter not applying to names on the Sandbox player list.
+
+# Balance [2026-11-14]
+- Conjurer is now a Tier 3 tank instead of a Tier 4 tank, and as such, it has been removed from Commander branch.
+- Fixed various incorrect or missing tooltips from tanks.
+- Fixed various incorrect or missing gun labels on Bird tanks.
+- Reverted Overhunter's scope and it now can scope and repel.
+- Reverted Cassowary's FOV and it can now scope.
+- Nerfed Delta Crasher's body damage.
+- Nerfed Delta Destroyer's missile back barrels.
+- Nerfed Gyro's missile reload to that of Twister's missiles.
+- Gave Integrator branch's hybrid drones the same stats as its counterparts.
+- Gave Consolidator an extra drone.
+- Gave Hightailer Brisker hybrid drones.
+- Fixed Browser not having controllable drones, and added it to Battleship branch.
+- Buffed Crackshot's movement speed but reduced its recoil, and gave it the Mingler nerf.
+- Slightly buffed Big Mac's bullet damage.
+- Slightly buffed Redistributor, Focal, Phoenix and Atomizer branch's bullet damage.
+- Nerfed Phoenix branch's bullet density on its mini bullet.
+- Buffed Central's reload slightly.
+- Synced Railgun's FOV to be synced with Sniper's FOV.
+- Gave Hackshot 2 extra gunner cannons to be more Minigun-like.
+- Nerfed Banshee branch's movement speed to be synced with Overseer branch.
+- Slightly buffed Issuer branch's minion acceleration.
+- Buffed Captain branch's minions overall but nerfed its movement speed to be synced with Overseer branch.
+- Buffed Handler by syncing it with Captain.
+- Buffed Inspector, Handler's Conductor's spawn rate to be synced to Manager's.
+- Nerfed Inspector's movement speed to be synced to Overlord's.
+- Buffed Charmer and Enigma's spawn rate.
+- Slightly buffed Baltimore branch's penetration.
+- Buffed Mega-Smasher branch to be synced with Smasher's HP and shield (except for Mega-Bonker).
+- Buffed Downpourer's AI minion FOV to be similar of Guster's but nerfed its minion damage.
+- Slightly buffed Whisker's block size but slightly nerfed its block speed.
+- Added Cruiser's right click ability to Zipper and Corvette branch where it is applicable.
+- Synced Corvette branch's FOV to match Cruiser branch.
+- Fixed the weapon labels on various Battleship branches.
+- Fixed Vortex's AI FOV not being the same as Guster branch.
+- Fixed Regulator having inconsistent swarm AI.
+- Fixed Maven being smaller than other hexagonal tanks.
+- Fixed Frother branch not displaying properly from Machine Trapper in the Class Tree.
+- Actually fixed Auto-Overdose branching from Auto-Overseer.
+- Fixed various amount of stat labels on tanks.
+- Fixed Mega-Banger having more HP than Banger, and being more dense.
+- Fixed Condenser using Frother's stats on its mini bullet.
+- Fixed Afterburner's stats not being consistent with Diesel Trapper.
+- Fixed Field Gun, Auto-Field Gun and Slinger not having the Artillery side cannon buff.
+- Reworked, redesigned, and added Dust Storm to Battleship branch.
+- Renamed Auto-Hexa-Trapper to Triple Hexa-Trapper.
+- Fixed various branching errors and inconsistencies.
+- Removed Shikra.
+- Buncher is a little faster.
+
+# Patch [2026-11-13]
+- The first Rogue egg now spawns in the first 12 waves of Siege instead of after 5 to 25 waves.
+- Fixed Siege bosses pathfinding incorrectly after the arena size adjustments.
+- Disconnected players' tanks now count toward server activity checks.
+- It's now possible to set the spawnpoint to your current location in Sandbox with $ arena spawnpoint set.
+- Team Police is now accessed with `+3 instead of `+P.
+
+# Patch [2026-11-10]
+- Auto-reconnect no longer triggers when you disconnect on the death screen.
+- Scores which have used incognito mode during the run will now be marked with a 🕵️ emoji like it was in the past. Save codes now also record the list of modes visited.
+- Healer scores have returned to normal, but shields will count toward the health maximum during score calculations.
+- AI for healing projectiles no longer target Sanctuaries.
+- The save code display now shows the full command used to claim the score instead.
+
+# Patch [2026-11-08]
+- Heals now apply to shields again, and healing shields now award score.
+- Reduced the FOV of Rogue bosses.
+- AI for healing projectiles now target allies instead of enemies.
+- Fixed the memory leak that caused a server crash.
+
+# Update [2026-11-08]
+- The Growth curve has been reverted to how it was back in 2023, and buffed back to its former glory! Players are now exponentially larger as they gain more score. Growth arenas have also had their sizes increased.
+- Similarly, Old Dreadnoughts' growth curve has also received a slight buff to match its original version.
+- In Siege, after a Rogue Boss spawns, the next boss will always spawn between 5 to 25 waves. If a Rogue egg fails to hatch, it will reappear 5 waves later.
+- In Sandbox, players can now place multiple walls at once in a line.
+
+# Balance [2026-11-08]
+- Heals no longer apply to shields. Score gained from healing has been temporarily reduced by 75% while we evaluate the effects of this change.
+- Nerfed the recoil of Legionary Crasher guns by 80%.
+- Rogue Celestials are now twice as fast, the same speed as other Rogues.
+
+# Patch [2026-11-08]
+- Fixed Siege bosses moving significantly slower when outside of player FOV.
+- Changed the color of Freyja and Gersemi.
+- Fixed the score pause timer not counting down when AFK.
+- Made the word filter have fewer false positives. Additionally, inappropriate words are now separated from offensive or profane words.
+
+# Patch [2026-11-06]
+- Chasing damage bonus now counteracts fleeing damage reduction before capping.
+- Rogue eggs now always spawn next to Sanctuaries.
+
+# Announcement [2026-11-05]
+- Discord account linking is now in public beta. For more information, join the community Discord server!
+- [Join the Community Discord](https://discord.gg/arrasio)
+- If you die due to an unfair reason while your account is linked, and you can provide proof, you may be able to get your score reinstated. Join the Discord for more information.
+
+# Update [2026-11-05]
+- The options menu has been reorganized.
+- You will now automatically reconnect after disconnections. You can disable this in the options menu.
+- Server categorization has been updated. Growth Arms Race is no longer shown in the Arms Race tab, and Old Dreadnoughts is now shown in the Other tab.
+- The kill bar is now enabled by default.
+- The class tree now shows which tier upgrades belong in.
+
+# Patch [2026-11-05]
+- The kill bar is now pentagon-colored if you're below 1 kill per 40k score, and legendary polygon-colored otherwise.
+- Made the smooth camera option smoother.
+- Automatic canvas rendering driver selection now always uses WebGL.
+
+# Update [2026-11-02]
+- The Halloween events have ended, and we're wrapping up October with four final Featured ArrasTubers! Make sure to check them out:
+- [Arras Pillbox](https://www.youtube.com/@ArrasPillbox)
+- [The Arras Noob](https://www.youtube.com/@thearrasnoob)
+- [Arras Beam](https://www.youtube.com/@ArrasBeam)
+- [infynotarras](https://www.youtube.com/@infynotarras328)
+- Additionally, we've added a new command to control multiple tanks at once in Sandbox!
+- Press `+M while hovering over another entity to toggle whether you control it or not. Press `+M on your own tank to stop controlling it without killing it.
+- Furthermore, the $ audit command can now be used to view recent operator commands from all players.
+- We look forward to seeing what new tricks and techniques you discover!
+
+# Patch [2026-11-01]
+- Reworked satellite wall handling once again. Satellites are now teleported toward the player when they collide with a wall.
+- Removed suffocation damage when a player is between non-colliding walls.
+- Sandbox Operators now have higher chat rate limits depending on tier.
+- Spectators can see all teams on their minimaps.
+
+# Patch [2026-10-30]
+- Fixed a few bugs that caused increased latency and rates of disconnection on slower connections or when the server is being overwhelmed.
+- Players can now chat while the arena restores.
+- The reconnect button should now be significantly more likely to work if you disconnected during a portal transfer. It's now also possible to reconnect after a failed portal transfer on the new server in a new tab if you use the correct server ID within 10 minutes.
+- Spectators now use middle click instead of double click to select an entity instead of a player.
+- Fixed Dreadnoughts being unrestorable and portals not working.
+- Fixed players not being able to reconnect in Siege when all Sanctuaries are destroyed.
+- AFK players no longer count toward team balancing.
+
+# Balance [2026-10-30]
+- Gave Lavisher and DH.98 the same FOV as Gunner Trapper.
+- Gave Overwark, Overmech, and Overpen the same movement speed and FOV as Overtrapper.
+- Fixed Death Star branch from Pounder not displaying properly on the class tree.
+- Added Buster to Constructor branch.
+- Added Foregunner and Foretrapper to Foreman branch.
+- Added Capgunner and Captrapper to Captain branch.
+- Added Oasis to Auto-Underseer branch.
+- Added Auto-overdose to Auto-Underseer branch.
+- Added Overcorvette to Commander branch.
+- Fixed Ganger branching from Foreman.
+- Fixed Auto-Overdose branching from Auto-Overseer.
+- Reverted Mastermind's addition to Mega-3 branch.
+- Reverted Widget's addition to Sprayer branch.
+- Removed Auto-Prodigy as Oasis exists.
+- Fixed a bug of Launchers and Rocketeers (numerous other tanks also) main missile inheriting the Artillery side cannon damage buff.
+- Fixed Sheller's bullet size on two of it's barrels.
+- Fixed Supplant's penetration.
+- Gave Chipmunk the same movement speed and FOV as Builder.
+- Buffed the trap lifespan of Diesel Trapper branch.
+- Slightly nerfed Headman's respawn rate but buffed Ganger and Doppelganger's respawn rate (like Foreman's).
+- Slightly buffed Ganger and Doppelganger's drone health and penetration.
+
+# Patch [2026-10-28]
+- You can now toggle whether your Assembler assemblents will merge with other players' assemblents. Turn on override to disable it.
+- Rogue bosses leader selection and train ordering now use the incognito score when it's enabled. In Growth and Old Dreadnought modes, incognito mode still works for the leaderboard, but the actual score is always displayed, while in Elimination, it is fully disabled.
+- Necromancers and Smashers have been readded to Siege because the original reasons for their removal are no longer applicable. However, as we move along, we're discovering new and novel reasons to keep some of these tanks removed. As such, Banger upgrades have been re-removed in Growth Arms Race Siege.
+- While inside bases, the distance drones can be repelled past the corner of your screen no longer scales with your FOV.
+- Moved the portals in Portal Maze 4TDM from inside bases to the center of the arena.
+- Fixed servers never restarting from inactivity when there are frequent saved restarts.
+
+# Balance [2026-10-28]
+- The score awarded for healing teammates has been doubled.
+- The minimum damage contribution needed for assist rewards has been reduced, and there is now a final-hit bonus when no other attacker has dealt damage to the tank for over a second.
+- The damage dealt by drones and bullets now both decreases when the target is fleeing the projectile and increases when the target is running toward it, but the damage gain from the speed of the projectile itself is capped such that an excessively high velocity collision does not deal excessively high damage.
+- Traps now deal the normal amount of damage even after they become stationary.
+
+# Event [2026-10-28]
+- The castle gates have opened for a new Halloween event: Vampirism! Enter if you dare, but guard your score...
+- In this event, any score you earn will act as your health. When you take damage, that score will be drained, but when you damage someone else, you'll siphon away half the score they lost. Once all your earned score is drained, your health is all that remains.
+
+# Announcement [2026-10-28]
+- [Take the Wrench Survey](https://forms.gle/rTZfqEGjATdz9NWR6)
+- We've temporarily removed Crowbars and Wrenches from Growth modes to gather feedback and see the effect of this change on the game meta. Let us know what you think.
+- We've also applied another round of Arms Race balance changes and fixes. Check out the Balance section for the full list of changes!
+
+# Update [2026-10-28]
+- The AFK protection system has been reworked.
+- Use $ afk to receive AFK protection, and run it again to leave. Players in their base will also automatically become AFK after 60 seconds without input, and return to normal when they interact with the game.
+- AFK tanks cannot move, fire, control their drones, or receive kill credit. They are protected from damage and do not collide with other tanks. Their protection will end if they leave their base or lose health.
+
+# Balance [2026-10-28]
+- Reverted Mega Trapper, Auto-Mega Trapper and Catcher's trap speed, but gave the rest a trap speed between the previous and current values.
+- Fixed Collision's missile not being the same speed as Projector.
+- Overall slightly nerfed Ganger and Doppelganger's drones.
+- Fixed Afterburner's spray.
+- Fixed Plant's minions to be consistent with Foundry but slightly buffed its spawn rate.
+- Applied the Parapet penetration nerf to Subjugator.
+- Slightly nerfed Bundler and Mega-Drifter's movement speed but buffed Cauldron and Sharper's movement speed.
+- Slightly nerfed Underseer branch's drone health.
+- Slightly buffed Stoner's drone health and damage.
+- Fixed Prodigy and Conjurer branches not having a drone count consistent with Underseer.
+- Fixed some Infestors not having a consistent drone count.
+- Removed Infestordrive and Stronghold having some uncontrollable drones, and you can now control them.
+- Gave Bastion Battleship swarm stats.
+- Gave Stronghold Carrier swarm stats.
+- Gave Myriad the Swarmer main bullet health buff.
+- Buffed Basher's movement acceleration but nerfed its movement speed to be the same as Bonker.
+- Fixed Neutralizer and Thwacker being useful.
+- Fixed Bracer being duplicated in Nailgun branch.
+- Removed Oscillator being in Machine Gunner branch.
+- Rearranged Double Twin Branch.
+- Rearranged Triple Shot Branch.
+- Removed Stauncher from upgrading to Sprayer (already upgrades to Foamer).
+- Removed Bulwark from Twin branch.
+- Removed Bent Bulwark from Triple Shot branch.
+- Added some of the new Phoenix tanks into their Tri-Angle branches.
+- Fixed a lot of Auto tanks not being in their respective branches.
+- Added Overdose to Doper branch.
+- Added Striker to Hewn Double branch.
+- Added Parakeet to Stall branch.
+- Added Courier to Carrier branch.
+- Added Warlord to Battleship branch.
+- Added Mastermind and Spoiler to Mega-3 branch.
+- Added Binder to Barricade branch.
+- Added Condenser to Focal branch.
+- Added Discharger to Machine Trapper branch.
+- Added Fleeter to Pinwheel branch.
+- Added Tornado to Death Star branch.
+- Added Assassin-3 to Ranger branch.
+- Added Creeper to Stalker branch.
+- Added Widget to Sprayer branch.
+- Added Gizmo to Jalopy branch.
+- Added Mandible to Auto-4 Branch.
+- Added Waster to Sniper-3 branch.
+- Added Contrivance to Diesel Trapper branch.
+- Redesigned Warlord to be more like Battleship, and gave it Battleship swarm stats.
+- Tweaked Claymore's design to match Spike's design.
+- Fixed Blizzard's turret design to be a Triangle instead of a Square, and gave it 3 turrets instead of 2 but slightly nerfed its swarm reload.
+- Renamed Mega Auto-Double Twin to Mega Auto-Double.
+- Renamed Auto-Double Flank Twin to Auto-Double Flank.
+- Made Hexa+ shape tanks the same size as Square shape tanks.
+- Made Infestor branch's size to be the same size as any Circular tank.
+- Tweaked the delay of some Prodigy tanks.
+- Fixed Colossus again.
+
+# Patch [2026-10-25]
+- Fixed Kronos missiles not spawning.
+- Fixed Exemplar having no drone limit.
+- Fixed Colossus being the Dreadnought body instead of the tank in Siege.
+
+# Update [2026-10-25]
+- Arms Race has received over 150 new tanks, including Assembler and Sprayer branches, alongside a wide range of balance changes, redesigns, and fixes!
+- We'd like to thank Rog456 and Stark109 for creating and updating all of these tanks!
+- We'd also like to thank zyzy, dabmark, toast🍞💫, onyxd, OopaAnna, Hertz, StormX, and Stars for testing and providing valuable feedback during the development process!
+- Check out the Balance section for the full list of changes.
+- The game mode rotation has also been updated once again, and the level 60 requirement to join Labyrinth has been removed.
+
+# Balance [2026-10-25]
+- Renamed the existing Assembler to Compilator and the existing Vulture to Shark.
+- Replaced Taser with Vulture and changed the branch's name theming accordingly.
+- Sprayer is now level 30 in Arms Race as it is in regular modes.
+- Added Assembler and Sprayer branches, plus many more new ones.
+- Renamed Directordrive branch's "storm" tanks and one of the Triple Auto-Smashers.
+- Fixed a few naming errors.
+- Redesigned Hewn Triple, Scatterer, Claymore, Molotov, Scorcher, Finger and the Delta Sprayer boss.
+- Made the Actuary and Injection healers less ugly.
+- Removed Band, Virago and Planner.
+- Fixed Stylist having Hybrid drones.
+- Fixed various tanks not branching or incorrectly branching to certain tanks.
+- Fixed Doper's drone acceleration.
+- Fixed Captrapper and Capgunner's minions to now be the same as Captain.
+- Fixed various Honcho tanks with their drone count (greatest example is Minister, 3 to 5).
+- Fixed Kingpin and Despot's drone count.
+- Fixed Triple Auto turrets being able to rotate a full 360 degrees.
+- Fixed Hognose's recoil and bullet speed turret on the snake.
+- Fixed Collision's pitcher cannons not doing the same amount as Pitcher.
+- Fixed some Tri-Pen's not being consistent with each other.
+- Fixed Seizer's trap not being the same as Mega Trapper's.
+- Fixed the recoil of Gunner Trapper tanks.
+- Fixed the recoil of Buttbuttin and Blower branch tanks.
+- Fixed some of Hewn's recoils.
+- Fixed Conqueror's stack.
+- Fixed Hexa-Mech, Rocket and various Bird tank cannon delays.
+- Fixed Field Gun branch secondary cannons' bullet size.
+- Fixed Refuge using AI swarms instead of normal ones.
+- Fixed a few Spawner branches having incorrect minion counts.
+- Nerfed Mega Trapper's range.
+- Nerfed Pincer's range.
+- Nerfed Toppler's pen.
+- Nerfed Parapet's blocks.
+- Slightly nerfed Thrasher.
+- Slightly nerfed Railgun branch's damage.
+- Nerfed Raven's damage further.
+- Nerfed Finger's bullet speed to be the same as Railgun.
+- Slightly nerfed Leviathan's bullet health.
+- Reduced Big Cheese branch's spawn rate slightly.
+- Reduced Nuker's back barrel recoil.
+- Reduced Alloy's movement speed.
+- Reduced Drifter's knockback.
+- Reduced Pentaseer's knockback.
+- Nerfed Guster's AI range slightly.
+- Nerfed Thorn's health to be the same as Spike, but now has more body damage.
+- Removed Body Size from Banger and Bonker branch.
+- Removed the Basic cannon recoil of Cockatiel branch.
+- Overhunter has had its repel removed in exchange for more scope.
+- Nerfed Crowbar's Turret FOV.
+- Cassowary and Sniper-3 have their scope removed in exchange for more FOV.
+- Sniper-3 branch now has less FOV on their turrets (applies to Lever), but has more Movement Speed.
+- Buffed Mega Spawner's reload slightly.
+- Buffed Productionist's reload slightly.
+- Slightly buffed Directordrive's turrets.
+- Slightly buffed Death Star branch.
+- Doper branch's except for Junkie has slightly more drone health.
+- Buffed Issuer to have the same stats as Spawner.
+- Buffed Baltimore branch's bullet speed and lifespan.
+- Increased Diviner's size.
+- Slightly buffed Foundry's spawn rate.
+- Buffed Mega Auto Turrets.
+- cobblerdrive
+- Buffed Honchodrive and Big Cheesedrive's turrets further, especially Big Cheesedrive.
+- Buffed Bent Minigun branch's bullet health, but nerfed Besra's bullet health.
+- Buffed some of the Vulture's upgrades.
+- Buffed Widget branch's bullet health slightly.
+- Buffed Diviner's reload to match Necromancer.
+- Buffed Hurler's damage and bullet speed on the main missile.
+- Buffed Swarmer's health on the main missile.
+- Buffed Inception's turret bullet speed.
+- Buffed Seriemas' main bullet.
+- Buffed Pitcher's mini bullets.
+- Buffed Buckshot, Boomstick, Sawed Off, and Pumper.
+- Slightly buffed Wark, Equalizer, and Machine Trapper branch.
+- Buffed Single tanks, Tricker, Bruiser, Coordinator, Gadget Gun, and Ternion.
+- Buffed Quintuplet and Slit Shot.
+- Buffed the mini bullets on every Artillery tank.
+- Buffed Crank's bullet lifespan.
+- Buffed Superintendent's swarms.
+- Buffed hybrid drones' FOV and speed.
+- Honcho Hybrids have more FOV and +1 drone.
+- Cruiser Hybrids have more FOV and the same reload as Cruiser.
+- Buffed Courser branch's reload slightly.
+- Buffed Carnivore's 4th bullet to sync up with its other bullets, but slightly nerfed its movement speed.
+- Scuffler and Boxer now have Pounder sides.
+- Overall buffed Underseer's drone health.
+- Infestor now has its exact stats from the base game and bounces much less.
+- Buffed Plauger's egg count.
+- Buffed Volley and Bent Gunner branch.
+- Buffed Blockade.
+- Buffed Pummeler.
+- Buffed Auto-Smasher's turret bullet speed.
+- Buffed Banger.
+- Buffed Launchers' penetration and bullet speed.
+- Buffed Gyro's reload.
+- Slightly nerfed Neutron's main bullet.
+- Charger's block now explodes as soon as it dies, but has less trap damage.
+- Applied Gale's cyclone nerf to other Minglers.
+- Rattler now uses a Sidewinder snake combined with a Twister missile.
+- Scorcher's rocket speed is now similar to Rocketeer's.
+- Mamba's sidewind speed is now similar to Rocketeer's.
+- Pit Viper's snake speed is now similar to Sidewinder's.
+- Hyperwinder's range is now the same as Sidewinder's.
+- Grazer now shoots bees instead of swarms.
+- Dust Storm now shoots swarms instead of bees.
+- Slightly tweaked Reverberator's delay.
+- Tweaked some of Smasher's attributes to be more consistent with each other.
+
+# Patch [2026-10-25]
+- Made Legionary Crasher's swarms spawn again and fixed them being faster than intended.
+- Optimized Optical Wall rendering.
+- Optimized and reworked satellite wall handling.
+- Reworked how maximum drone counts are handled, allowing more drone spawners to be used in some cases.
+
+# Patch [2026-10-24]
+- Fixed more modes being displayed incorrectly.
+- Fixed assemblents not scaling up the damage dealt to projectiles.
+- Fixed base portal zones being invisible in Portal Maze 4TDM.
+- Fixed tanks being killed immediately when reloading after saved restarts.
+- Fixed polygons spawning in Sandbox after saved restarts.
+
+# Announcement [2026-10-22]
+- This week's Featured ArrasTuber spotlight brings four more channels! Make sure to check them out below, or open the links menu to see all of our featured creators.
+- [OK [YT]](https://www.youtube.com/@OK-hr1fn)
+- [NightBladezz](https://www.youtube.com/@NightBladezzz)
+- [wdiutn](https://www.youtube.com/@wdiutn)
+- [arrasgameplay](https://www.youtube.com/@arrasgameplayGM)
+- We hope to bring you more new faces next week!
+
+# Patch [2026-10-18]
+- Fixed all entities not having enough health.
+- Fixed bosses being generally weaker.
+- Fixed Charger branch exploding a bit too much in Space modes.
+- Fixed Whirlwind satellites getting trapped.
+- Players may now shoot in the Nexus.
+
+# Announcement [2026-10-18]
+- This week, we'd like to put the spotlight on four new Featured ArrasTubers! Make sure to check out their channels below, or open the links menu to see all of our featured creators.
+- [Troyota](https://www.youtube.com/@troyotasupraaa)
+- [Double Square](https://www.youtube.com/channel/UClSjjHu1p16hGxcbfz51haA)
+- [The Nexus Hybrid](https://www.youtube.com/@thenexushybrid)
+- [Gotterdammerung](https://www.youtube.com/@gotterdammerungarrasio)
+- Stay tuned for more new faces next week!
+
+# Patch [2026-10-18]
+- Whirlwind satellites no longer pass through walls.
+- Saved restarts now pause the arena for 1 minute instead of 30 seconds.
+- Removed the $ clan command in Train Wars.
+- Fixed Magic Maze walls moving a bit too much.
+- Fixed Growth Arms Race Maze Clan Wars and a few other modes not being displayed as having Maze.
+- Fixed Assembler blocks not merging.
+- Fixed block traps not colliding when the change was only meant to apply to regular traps.
+- Fixed smaller bullets dealing too much damage and bigger bullets not dealing enough damage.
+- Fixed drones and slower bullets not dealing enough damage.
+- Fixed Dominators and Sanctuaries receiving less damage than intended.
+
+# Patch [2026-10-17]
+- The break time between Siege waves are now capped at 30 seconds. Additionally, every 15 Siege waves, the time between waves is capped at 1 minute and 30 seconds instead.
+- Saved restarts now retain Sanctuary upgrades and Rogue Bosses in Siege, as well as permission levels in Sandbox.
+- Servers which overload will now also perform a saved restart unless the server has restarted within the last 10 minutes.
+- Traps and swarm drones are now excluded from same team collisions like bullets for performance reasons.
+- Sandbox servers now allow 3 tabs instead of 1 again.
+- Changed the $ arena public and private command to the $ arena discoverable command.
+- Fixed a bug that prevented Healers from gaining score from healing.
+- Fixed a bug that can cause Sandbox servers to crash.
+- Fixed portals not sending players to between Old Dreadnoughts servers.
+
+# Patch [2026-10-15]
+- Fixed portals sending players to Growth and Arms Race servers, retaining extra skill points in the process.
+
+# Update [2026-10-15]
+- All maze or room layout changes after June 2025 have been reverted.
+- Whirlwind is now back, replacing Desmos.
+- The game mode rotation has also been updated, but expect more mode rotation changes to happen soon.
+- When a game update occurs, all servers will now perform a saved restart immediately instead of waiting for a natural restart. This means that each server will save its arena state and restart before restoring everything back to how it was. To keep your progress, you will need to reload and rejoin the restored arena within 30 seconds.
+- The servers should now be significantly more optimized.
+
+# Patch [2026-10-15]
+- Fixed Physician being able to heal itself.
+- Gaps between Siege waves are now capped at 15 seconds instead of 1 minute.
+
+# Announcement [2026-10-14]
+- Arras.io will be undergoing maintenance on {{Intl.DateTimeFormat([],{weekday:'long',month:'numeric',day:'numeric'}).format(new Date('2026-10-15T10:00:00Z'))}} at {{Intl.DateTimeFormat([],{hour:'numeric',timeZoneName:'short'}).format(new Date('2026-10-15T10:00:00Z'))}}, and will undergo maintenance every {{Intl.DateTimeFormat([],{weekday:'long'}).format(new Date('2026-10-15T10:00:00Z'))}} {{Intl.DateTimeFormat([],{hour:'numeric',timeZoneName:'short'}).format(new Date('2026-10-15T10:00:00Z'))}} for security updates from now on.
+
+# Announcement [2026-10-07]
+- Maintenance has completed.
+- Asia servers have been readded and will remain available for the foreseeable future!
+
+# Update [2026-10-03]
+- Readded the Sandbox $ nexus command.
+- Reverted 2TDM bases to be on the left and right edges of the arena, and 4TDM bases to be on the corners.
+
+# Balance [2026-10-03]
+- Reverted Fork and Conqueror to their old behavior with a slight damage nerf.
+
+# Announcement [2026-10-03]
+- Arras.io will be undergoing maintenance on {{Intl.DateTimeFormat([],{weekday:'long',month:'numeric',day:'numeric'}).format(new Date('2026-10-07T04:00:00Z'))}} at {{Intl.DateTimeFormat([],{hour:'numeric',timeZoneName:'short'}).format(new Date('2026-10-07T04:00:00Z'))}}.
+- All servers will temporarily shut down before restarting. We expect that the maintenance period will be brief.
+
+# Patch [2026-10-02]
+- Removed support for IPv6.
+
+# Announcement [2026-09-27]
+- We're running some polls and looking for feedback about some changes you'd like us to revert in the unofficial community Discord server. Come share your thoughts, or just hang out and talk with other players!
+- We've also brought back chat and player names in all modes and reopened the Nexus so players can discuss the upcoming changes.
+- [Join the Community Discord](https://discord.gg/arrasio)
+
+# Announcement [2026-09-24]
+- Arras.io has been through a lot over the past eight years, and we know that many of you haven't had the best experience.
+- We'd like to better understand what the players think, and what you want to see from the game moving forward.
+- As such, we're putting out a survey for you to share your experiences, frustrations, ideas, and hopes for the game.
+- Your responses will be read and analyzed to help shape the future of arras.io. We appreciate you taking the time to give us your feedback!
+- [Take the Survey](https://survey.arras.io/s/cmu4hsqtc000501ubbwrfqwk2)
+
+# Patch [2026-09-15]
+- Fixed multiple vulnerabilities that caused server crashes.
+
+# Patch [2026-09-10]
+- Added Cloudflare Turnstile.
+
+# Announcement [2026-09-09]
+- Maintenance has mostly completed.
+- Expect more server restarts than usual over the next few days as we finish up.
+
+# Announcement [2026-09-05]
+- Arras.io will be undergoing maintenance beginning on {{Intl.DateTimeFormat([],{weekday:'long',month:'numeric',day:'numeric'}).format(new Date('2026-09-09T04:00:00Z'))}} at {{Intl.DateTimeFormat([],{hour:'numeric',timeZoneName:'short'}).format(new Date('2026-09-09T04:00:00Z'))}}.
+- All servers will shut down and become unavailable during this maintenance period. We expect that this maintenance period may take several hours.
+
+# Patch [2026-08-22]
+- Fixed an issue where occasionally the game persistently loads to a blank screen for all players.
+
 # Patch [2026-08-17]
 - Oceania servers have been restored.
 - Asia servers have been removed and will remain unavailable for the foreseeable future.
@@ -7,7 +702,7 @@
 - These notices resulted in the deletion of our official Discord server and most proxy sites, as well as various server outages.
 - We believe that the claims raised in these notices overstate the scope of copyright protection of video game mechanics, and we are working with Discord and our hosting providers to restore affected services.
 - A detailed, transparent summary of the situation is available here:
-- !(View Full Announcement)
+- [View Full Announcement](/ext/diep-dmca/announcement)
 
 # Patch [2025-12-02]
 - Temporarily Removed the Discord button.
