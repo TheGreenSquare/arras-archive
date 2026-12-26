@@ -12,6 +12,7 @@ All of these are subject to the licenses they were released under. All dates are
 ## [arras-mayhem](<https://washikamome.itch.io/arras>)
 - Clientside source code (`/arras-mayhem-client/` — `Last updated 2023-09-24`)
 - Serverside source code (`/arras-mayhem-server/` — `Last updated 2025-07-10`)
+- Google Drive gallery (`/arras-mayhem-gallery/` — `Last updated 2023-01-24`)
 
 ## Open Source Arras
 - aps-plus (`/aps-plus/` — `Last updated 2022-12-31`)
