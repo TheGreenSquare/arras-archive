@@ -1,7 +1,61 @@
-# Patch [2026-12-16]
+# Event [2026-12-21]
+- The Daily Tank event has started! A daily tank will be featured on the upgrade menu every day for the next week for all players.
+- Additionally, Winter Mayhem has moved to Growth Arms Race Siege Blitz. Bosses there will be able to grow just like players.
+
+# Update [2026-12-21]
+- Added a new VPN detection system.
+
+# Patch [2026-12-21]
+- Adjusted the score and size of bosses in Winter Mayhem.
+- Old Dreadnought modes now behave like non-Growth modes for incognito score adjustments.
+- Touching more than one Checkpoint Wall no longer activate them.
+
+# Balance [2026-12-21]
+- Merged a few redundant tanks into new upgrades.
+- Buffed Artillery branch's bullet health, keeping it below Foctillery branch.
+- Buffed Foctillery branch's mini bullet range.
+- Buffed the recoil of Equalizer and Discharger branch.
+- Buffed Equalizer branch's traps, except for the trap pellets.
+- Buffed Volley pellet tanks and tweaked their design.
+- Buffed Spawner hybrid tanks' minion bullet damage.
+- Buffed Garage and Tommy's recoil.
+- Buffed Gadget Gun's bullet health even more.
+- Removed the Doper nerf from Mosey branch.
+- Slightly buffed Discharger branch's trap health, except for Fusillade and Pivoter.
+- Slightly buffed Flock and Grazer's bees.
+- Slightly buffed Atomizer branch's bullet health.
+- Slightly buffed Duelist's bullet damage and recoil.
+- Slightly buffed Triple Auto tanks' turret arc.
+- Slightly buffed Diesel Trapper's trap lifespan to be the same as Jalopy Trapper.
+- Slightly buffed Pentaseer branch's drone health.
+- Slightly buffed Executor, Ransacker and Butcher's bullet damage.
+- Slightly buffed Blizzard and Apricot's swarms.
+- Slightly buffed Productionist branch's spawn rate but nerfed Manufacture's.
+- Nerfed Gimmicker's turret damage to be similar to Inception.
+- Reverted Ultra Hunter's reload buff.
+- Slightly nerfed Seriemas' launcher missile health.
+- Slightly nerfed Blockade's reload.
+- Slightly nerfed Backer's block damage.
+- Reworked Queller branch's side cannons to be more mega-like.
+- Reworked Apricot to have less drone FOV but more swarm FOV.
+- Slightly increased Tumble's spray.
+- Tweaked Conveyor's design.
+- Synced Whisker to have the same FOV and movement speed as Builder.
+- Synced Mega Factory and Aerodome to have the same movement speed as Factory.
+- Fixed Thwarter not using the same main barrel stats as Queller.
+- Fixed Underseer branch not having the same drone speed as in normal modes.
+- Fixed Spawner hybrid tanks not using the same FOV as hybrid drones.
+- Fixed some Spawner tanks being able to insta-reload their minions when dying.
+- Fixed Double Spreadshot's barrel count.
+- Fixed various Machine Trapper stat inconsistencies.
+- Fixed some Equalizer tanks missing their trap stat name.
+- Fixed some Ordnance tanks missing their scope tooltip.
+- Fixed Underdrive's auto turret not being able to aim at shapes.
+
+# Patch [2026-12-19]
 - The game now requires the client and server to have the exact same build version.
 
-# Announcement [2026-12-16]
+# Announcement [2026-12-19]
 - Maintenance has been completed.
 
 # Announcement [2026-12-16]
